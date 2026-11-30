@@ -133,8 +133,8 @@ def main():
     parser = argparse.ArgumentParser(
         description='Hide EXE file in image using LSB steganography'
     )
-    parser.add_argument('image', help='Path to cover image')
-    parser.add_argument('exe', help='Path to EXE file to hide')
+    parser.add_argument('-image', help='Path to cover image')
+    parser.add_argument('-exe', help='Path to EXE file to hide')
     parser.add_argument('-o', '--output', default='stego_image.png',
                         help='Output stego image path (default: stego_image.png)')
     
@@ -154,4 +154,4 @@ def main():
     hider.hide_exe(args.image, args.exe, args.output)
 
 if __name__ == '__main__':
-    main()
+    main() 
